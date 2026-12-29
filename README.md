@@ -47,7 +47,7 @@ The dataset contains customer demographic information, purchase activity, campai
 ## Files
 - `cleaned_customer_data.csv` – cleaned dataset.
 - `Customer_Personality_Analysis.ipynb` – original Google Colab notebook (recommended repository file).
-- `Customer_Personality_Analysis.pdf` – PDF export of the notebook, if included.
+
 
 ## How to Run
 1. Open the notebook in Google Colab or Jupyter Notebook.
